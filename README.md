@@ -34,7 +34,7 @@
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/k-ullas-kumar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:k.ullaskumar19@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/k-ullas-kumar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:k.ullaskumar19@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-F38020.svg?logo=cloudflare&logoColor=white)](https://portfolio.k-ullaskumar19.workers.dev/)
 
 <!-- Snake Game Repo View -->
 
